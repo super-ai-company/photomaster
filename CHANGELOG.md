@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 (2026-12-28)
+
+- The viewfinder now fills the screen, a third larger than before. Prefer 3:4? Tap the top right corner.
+- Documents are cropped and straightened for you, and several pages become one PDF.
+- Copy English or Chinese text off a page.
+- It all happens on your phone. Nothing is uploaded.
+
 ## 1.1.0 (2026-12-27)
 
 - Now in Traditional Chinese: screens, spoken directions and voice commands.

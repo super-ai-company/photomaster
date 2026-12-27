@@ -7,6 +7,7 @@
 - **It knows what you are shooting**: portraits, groups, pets, food, flowers, documents, night, buildings and sunsets are each shot in their own way.
 - **It tells you what is off**: one line at a time, on screen or out loud. "Step back a little." "Backlit. Turn so light hits the face."
 - **Shoot alone**: a V sign, a thumbs up or a spoken word takes the photo.
+- **Paper to PDF**: pages are cropped, straightened and whitened, several pages become one PDF, and the text can be copied (Thai text on iPhone only).
 - **Seven looks, originals kept**: drag the red line to compare, and switch looks any time.
 - **Faces stay as they are**: no skin smoothing, no slimming, no reshaping.
 - **Private**: photos are not uploaded. The Android app does not even ask for network access.
