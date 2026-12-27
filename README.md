@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/icon.webp" width="88" alt=""></p>
 <h1 align="center">Photo Master</h1>
 <p align="center">Just aim. It sees what you are shooting, draws in red where to move, and one tap gives you a finished photo.</p>
-<p align="center"><a href="https://github.com/super-ai-company/photomaster/releases/latest"><b>Android: download the APK</b></a> &nbsp;·&nbsp; <a href="https://xmanx.com/photomaster/en/"><b>Website</b></a></p>
+<p align="center"><a href="https://github.com/super-ai-company/photomaster/releases/latest"><b>Android: download the APK</b></a> &nbsp;·&nbsp; <a href="https://apps.apple.com/app/id6851662050"><b>iPhone: App Store</b></a> &nbsp;·&nbsp; <a href="https://xmanx.com/photomaster/en/"><b>Website</b></a></p>
 <p align="center"><img src="assets/1.webp" width="230" alt="A red frame shows where the person should be, with one line of advice below"> &nbsp; <img src="assets/2.webp" width="230" alt="In position: the red ring closes around the shutter"> &nbsp; <img src="assets/3.webp" width="230" alt="Drag the red line to compare the original with the finished photo"></p>
 
 - **It knows what you are shooting**: portraits, groups, pets, food, flowers, documents, night, buildings and sunsets are each shot in their own way.
@@ -11,7 +11,7 @@
 - **Faces stay as they are**: no skin smoothing, no slimming, no reshaping.
 - **Private**: photos are not uploaded. The Android app does not even ask for network access.
 
-Free, with no ads and no account. Needs Android 9 or later on a 64-bit phone. Fully tested on an Honor Magic6 Pro and a Huawei tablet with Android 10; other models have not been tested one by one. The iPhone version is in App Store review.
+Free, with no ads and no account. Needs Android 9 or later on a 64-bit phone. Fully tested on an Honor Magic6 Pro and a Huawei tablet with Android 10; other models have not been tested one by one. The iPhone version (iOS 17 or later) is on the [App Store](https://apps.apple.com/app/id6851662050).
 
 To update, tap "…" in the app, then "Check for a new version". It opens the [download page](https://xmanx.com/photomaster/en/android/), which tells you whether you have the latest. Install over the old version; your photos stay.
 
