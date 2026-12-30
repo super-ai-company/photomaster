@@ -5,8 +5,9 @@
 - Nine new looks, sixteen in all: Vivid, Cream, Airy, Cool, Forest, Blue hour, Retro, Street and Silver.
 - Each new look unlocks for good after one ad, played only when you ask.
 - Share the original and the finished photo side by side.
-- The app and its spoken guidance now come in thirteen languages.
-- Copy Japanese, Korean, Vietnamese, Spanish and German text off a page too.
+- The app and its voice commands now work in thirteen languages.
+- It tells you when a new version is out. Under “…” you can also check yourself or email us.
+- Buttons and text stay fully visible at the largest text size.
 
 ## 1.2.1 (2026-12-30)
 
