@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1 (2026-12-30)
+
+- The app now tells you when a new version is out. You can also check yourself under “…”.
+- Email us straight from “…”.
+- Buttons and text now stay fully visible at the largest text size.
+
 ## 1.2.0 (2026-12-28)
 
 - The viewfinder now fills the screen, a third larger than before. Prefer 3:4? Tap the top right corner.
