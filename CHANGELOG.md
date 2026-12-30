@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.0 (2026-12-31)
+
+- Nine new looks, sixteen in all: Vivid, Cream, Airy, Cool, Forest, Blue hour, Retro, Street and Silver.
+- Each new look unlocks for good after one ad, played only when you ask.
+- Share the original and the finished photo side by side.
+- The app and its spoken guidance now come in thirteen languages.
+- Copy Japanese, Korean, Vietnamese, Spanish and German text off a page too.
+
 ## 1.2.1 (2026-12-30)
 
 - The app now tells you when a new version is out. You can also check yourself under “…”.
