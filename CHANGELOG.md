@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.3 (2027-01-01)
+
+- Close the app right after it says the photo is taken and the photo is still kept. A long exposure that was not finished is completed the next time you open the app.
+- After reopening the app, saving earlier document pages as one PDF no longer waits forever.
+- System buttons such as Copy, Paste and Back now follow the language you chose in the app.
+- Cancelling a gimbal search now really stops it from connecting. Fixed photos showing wrongly after changing the frame or comparing looks.
+
 ## 1.3.2 (2026-12-31)
 
 - Saying “don’t take a photo” or “no pictures of the kids” now stops it, and it will not shoot on its own again until you press the shutter.
