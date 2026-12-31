@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.2 (2026-12-31)
+
+- Saying “don’t take a photo” or “no pictures of the kids” now stops it, and it will not shoot on its own again until you press the shutter.
+- If a photo has not reached your gallery yet, you are told it is the only copy before you delete it, and you can retry. Unsaved originals are never cleared.
+- If a crop cannot be saved, you keep seeing the original. A multi-page PDF waits until every page is ready, and tells you why if it fails.
+- Fixed photos occasionally being saved twice.
+
 ## 1.3.1 (2026-12-31)
 
 - New icon. A red outline now shows where the person should stand, and when it is too dark you get told how to fix it.
