@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.3.1 (2026-12-31)
+
+- New icon. A red outline now shows where the person should stand, and when it is too dark you get told how to fix it.
+- Nine new looks, sixteen in all: Vivid, Cream, Airy, Cool, Forest, Blue hour, Retro, Street and Silver.
+- Each new look unlocks for good after one ad, played only when you ask.
+- Share the original and the finished photo side by side.
+- The app and its voice commands now work in thirteen languages.
+- It tells you when a new version is out. Under “…” you can also check yourself or email us.
+- Buttons and text stay fully visible at the largest text size.
+
 ## 1.3.0 (2026-12-31)
 
 - Nine new looks, sixteen in all: Vivid, Cream, Airy, Cool, Forest, Blue hour, Retro, Street and Silver.

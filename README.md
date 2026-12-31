@@ -2,7 +2,7 @@
 <h1 align="center">Photo Master</h1>
 <p align="center">Just aim. It sees what you are shooting, draws in red where to move, and one tap gives you a finished photo.</p>
 <p align="center"><a href="https://github.com/super-ai-company/photomaster/releases/latest"><b>Android: download the APK</b></a> &nbsp;·&nbsp; <a href="https://apps.apple.com/app/id6851662050"><b>iPhone: App Store</b></a> &nbsp;·&nbsp; <a href="https://xmanx.com/photomaster/en/"><b>Website</b></a></p>
-<p align="center"><img src="assets/1.webp" width="230" alt="A red frame shows where the person should be, with one line of advice below"> &nbsp; <img src="assets/2.webp" width="230" alt="In position: the red ring closes around the shutter"> &nbsp; <img src="assets/3.webp" width="230" alt="Drag the red line to compare the original with the finished photo"></p>
+<p align="center"><img src="assets/1.webp" width="230" alt="A red outline shows where the person should be, with one line of advice below"> &nbsp; <img src="assets/2.webp" width="230" alt="In position: the red ring closes around the shutter"> &nbsp; <img src="assets/3.webp" width="230" alt="Drag the red line to compare the original with the finished photo"></p>
 
 - **It knows what you are shooting**: portraits, groups, pets, food, flowers, documents, night, buildings and sunsets are each shot in their own way.
 - **It tells you what is off**: one line at a time, on screen or out loud. "Step back a little." "Backlit. Turn so light hits the face."
